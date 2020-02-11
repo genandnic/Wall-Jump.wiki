@@ -1,1 +1,1 @@
-[Download on Curseforge](https://www.curseforge.com/minecraft/mc-mods/wall-jump)
+https://www.curseforge.com/minecraft/mc-mods/wall-jump
